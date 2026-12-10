@@ -20,9 +20,16 @@ body {
 # Tutorials
 :::
 
+**Fall 2026**
+
+- Stochastic Processes ([A.Ocello](https://antonio-ocello.github.io/)) — graduate course, 30 students @ [ENSAE Paris](https://www.ensae.fr/)
+
+- Measure Theory ([V.Divol](https://vincentdivol.ouvaton.org/)) graduate course, 30 students @ [ENSAE Paris](https://www.ensae.fr/)
+
 **Fall 2025**
 
 - Stochastic Processes ([Prof. N. Chopin](https://nchopin.github.io/)) — graduate course, 30 students @ [ENSAE Paris](https://www.ensae.fr/)
+
 
 
 ---
